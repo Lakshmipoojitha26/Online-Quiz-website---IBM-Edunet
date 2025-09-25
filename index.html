@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Qzify - Start</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Background pattern -->
+  <div class="background"></div>
+
+ <!-- Glassmorphism container -->
+<div id="home-page" class="start-container">
+  <h1 class="logo">Qzify</h1>
+  <p class="quote">“Knowledge is power, but quizzes make it fun.”</p>
+  <button class="start-btn" onclick="goToFrontendQuiz()">Frontend Quiz →</button>
+</div>
+
+<!-- Name Input Popup -->
+<div id="name-popup" class="popup hidden">
+  <div class="popup-content">
+    <h3>Enter Your Name</h3>
+    <input type="text" id="username-input" placeholder="Your name">
+    <button id="submit-name-btn">Start Quiz</button>
+  </div>
+</div>
+
+<!-- Leaderboard Button (Top-Right) --> 
+ <button id="toggle-leaderboard">Leaderboard</button>
+
+ <!-- Leaderboard Full Page Overlay -->
+ <div id="leaderboard-page">
+   <div class="leaderboard-card">
+     <h2>🏆 Leaderboard 🏆</h2> 
+     <ul id="leaderboard-list"></ul> 
+     <button id="close-leaderboard">Close</button> 
+    </div>
+   </div>
+
+
+
+<!-- Quiz Domains Page -->
+<div id="quiz-domains" class="hidden glass-card">
+  <h2 class="title">Choose Your Quiz Domain</h2> 
+  <div class="card-container">
+    <div class="card" onclick="startQuiz('html')">HTML Quiz</div>
+    <div class="card" onclick="startQuiz('css')">CSS Quiz</div>
+    <div class="card" onclick="startQuiz('js')">JavaScript Quiz</div>
+  </div>
+</div>
+
+<!-- Quiz Page -->
+<div id="quiz-page" class="hidden glass-card">
+  <button id="back-btn" onclick="goBack()">← Back</button>
+  <div class="quiz-header">
+    <h2 id="question-text"></h2>
+    <span id="timer">15s</span>
+  </div>
+  <div id="options-container"></div>
+  <p id="explanation" class="hidden"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
